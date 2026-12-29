@@ -1,1 +1,39 @@
 /*  your css code here. If applicable */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container{
+	  width: 400px;
+    background-color: #f1f1f1;
+    text-align: center;
+    padding: 60px 20px;
+    box-shadow: 0px 5px 15px #ccc;
+}
+img {
+    width: 320px;
+    height: 200px;
+}
+
+h1 {
+    font-size: 50px;
+    margin: 5px;
+}
+
+p {
+    font-size: 30px;
+    margin: 5px;
+}
+
+button {
+    background-color: #ff5b5b;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 15px 20px;
+    font-size: 25px;
+    margin-top: 20px;
+    cursor: pointer;
+}
